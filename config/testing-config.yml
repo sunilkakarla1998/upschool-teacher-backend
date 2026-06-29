@@ -1,0 +1,13 @@
+data:
+  config:
+    accessKeyId:
+      - dummyaccessKeyId
+    secretAccessKey:
+      - dummysecretAccessKey
+
+  randomSecretKey:
+    secretKey:
+      - dummysecretKey
+  sendOtpArn:
+    arn:
+      - arn:aws:sns:ap-south-1:036801103583:testing-upschool-sendOTP
